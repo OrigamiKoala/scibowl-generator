@@ -38,6 +38,7 @@
     - Use the sketches from the "Master Outline" document.
     - Write in the same style/tone as past Science Bowl packets.
     - Incorrect answer choices should correspond to the common misconceptions and errors that students would likely make. 
+    - Write in the terse, brief style of past packets.
     - Keep a strictly neutral tone. NEVER include hints, warnings, or clarifying instructions (e.g., "Do not assume...", "Account for...", "Do not rely on...").
     - NEVER hint at the problem solution or trap. 
     - Do not include any commentary.
@@ -100,6 +101,7 @@
     - The problems should all be solvable without a scientific calculator, within the time window (5 seconds for tossups, 20 seconds for bonuses).
     - Multiple choice questions should have exactly ONE correct answer.
     - No answers should be long, complicated formulas.
+    - Write in the terse, brief style of past packets.
 ---
 
 ## Agent: Compiler

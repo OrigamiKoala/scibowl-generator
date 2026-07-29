@@ -36,6 +36,7 @@ All agents operate within the same environment.
   - Use `\ch{}` from the `chemformula` package for all reactions. Never use `mhchem`.
   - Every graph, phase diagram, or cell schematic must be coded natively using LaTeX `TikZ` syntax.
   - No bold characters (`\textbf` or `\mathbf`) are allowed inside math environments or regular text blocks.
+  - The writing style should be terse and short, while still being gramatically correct, as seen in past packets. Answer choices should be as short as possible.
 
 ### Step 3: Blind Verification & Distractor Assertion (Solver)
 - **Solver** reads *only* the problem text block. It must programmatically evaluate the problem inside the sandbox to isolate the unique true value before looking at the choices.

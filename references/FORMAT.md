@@ -31,3 +31,21 @@ Short answer questions should be phrases, not full-length explanations of a phen
 Multiple Choice questions, when applicable, should have a consistent format (e.g. "W) increasing, increasing, X) increasing, decreasing, Y) decreasing, increasing, Z) decreasing, decreasing)"). Also ensure answer choices do not include extra words like "The" - the answer choices, unless they are explanations of phenomena, should be relatively short.
 
 Each answer choice should get a new line.
+
+# Writing Style
+
+***This file governs structure. `references/STYLE.md` governs wording, and it is binding.***
+
+The most common failure mode of generated packets is that the science is fine but the prose is
+wrong: stems are two or three times longer than real ones, and answer choices are long,
+unparallel sentences that a competitor cannot repeat verbatim after an early buzz. `STYLE.md`
+gives measured word limits, banned constructions, and worked rewrites for exactly these problems.
+
+Read `STYLE.md` before writing any question, and run `scripts/check_style.py` on the result:
+
+```
+python3 scripts/check_style.py <packet.tex>              # per-question violations
+python3 scripts/check_style.py 'past_packets/*.tex' --summary   # what real packets look like
+```
+
+A packet is not finished while that script reports any ERROR.

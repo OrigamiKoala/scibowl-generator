@@ -2,11 +2,11 @@
 """Mechanical style checker for generated Science Bowl packets.
 
 Checks the hard limits in references/STYLE.md. Every threshold here was measured
-against the real packets in past_packets/ -- run this script on those files to see
+against the real packets in references/past_packets/ -- run this script on those files to see
 what a passing packet looks like.
 
     python3 scripts/check_style.py packet.tex
-    python3 scripts/check_style.py past_packets/*.tex --summary
+    python3 scripts/check_style.py references/past_packets/*.tex --summary
 
 Exit code is 1 if any ERROR-level violation is found, 0 otherwise. WARN-level
 findings are style smells that need a human judgment call, not automatic rejection.
@@ -23,7 +23,7 @@ from statistics import median
 # packets, so it fires only on genuine outliers rather than on ordinary questions.
 # Keyed by (kind, "MC"/"SA"): multiple choice stems must be tighter than calculation
 # stems, because they are the ones competitors buzz through.
-# Measured over past_packets/ (n=798): multiple choice stems stay tight whether tossup or
+# Measured over references/past_packets/ (n=798): multiple choice stems stay tight whether tossup or
 # bonus (median 22-26, p90 43) because competitors buzz through them; short answer
 # calculation stems legitimately need setup (bonus SA median 35, p90 68).
 STEM_CAP = {          # p90 of the real packets

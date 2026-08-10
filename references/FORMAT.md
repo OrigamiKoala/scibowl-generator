@@ -18,7 +18,7 @@ There are 6 subjects: Math, Physics, Chemistry, Biology, Earth and Space Science
 
 # Difficulty Levels
 
-National Science Bowl has three main difficulty levels: Regionals Round Robin (Rounds 1-5), Nationals Round Robin (Rounds 6-10), and Nationals Double Elimination (Rounds 11-16). Please see past_packets/ for a sense of how the rounds' difficulty levels are structured. Generally, tossups are easier than bonuses and do not involve calculations, while bonuses may.
+National Science Bowl has three main difficulty levels: Regionals Round Robin (Rounds 1-5), Nationals Round Robin (Rounds 6-10), and Nationals Double Elimination (Rounds 11-16). Please see references/past_packets/ for a sense of how the rounds' difficulty levels are structured. Generally, tossups are easier than bonuses and do not involve calculations, while bonuses may.
 
 # Packet Format
 
@@ -45,7 +45,7 @@ Read `STYLE.md` before writing any question, and run `scripts/check_style.py` on
 
 ```
 python3 scripts/check_style.py <packet.tex>              # per-question violations
-python3 scripts/check_style.py 'past_packets/*.tex' --summary   # what real packets look like
+python3 scripts/check_style.py 'references/past_packets/*.tex' --summary   # what real packets look like
 ```
 
 A packet is not finished while that script reports any ERROR.

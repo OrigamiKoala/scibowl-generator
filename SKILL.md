@@ -2,8 +2,9 @@
 name: scibowl-generator
 description: Handles the end-to-end generation of a science bowl packet.
 compatibility: Requires python3 with numpy and scipy
-allowed-tools: [code_execution, web_search]
-agents: ./AGENTS.md
+allowed-tools: code_execution web_search
+metadata:
+  agents: ./AGENTS.md
 ---
 
 # Skill: End-to-End Science Bowl Generation Engine
@@ -14,8 +15,8 @@ Coordinate a structured, multi-agent assembly line to generate complex National 
 ## Shared File Environment Matrix
 All agents operate within the same environment.
 - **Reference Assets**: `references/FORMAT.md`, `references/STYLE.md`, `references/EXCLUDED_TOPICS.md`
-- **Historical Data**: `past_packets/`
-- **Tooling**: `scripts/check_style.py` — mechanical style linter, calibrated against `past_packets/`
+- **Historical Data**: `references/past_packets/`
+- **Tooling**: `scripts/check_style.py` — mechanical style linter, calibrated against `references/past_packets/`
 - **Pipeline Artifacts**: `Master Outline` (Text) $\rightarrow$ `Problems` (LaTeX) $\rightarrow$ `Problems` (style-edited) $\rightarrow$ Final Compiled Output
 
 ---
@@ -64,7 +65,7 @@ All agents operate within the same environment.
 - **Compiler** collects the verified question structures.
 - It formats according to the past test convention.
 - It verifies that the entire document can compile via pdfLaTeX with zero environment bugs.
-- ***Final gate***: run `python3 scripts/check_style.py <final packet>`. The packet is not deliverable while any ERROR remains. Compare the shape of the output against the real corpus with `python3 scripts/check_style.py 'past_packets/*.tex' --summary` — the generated packet's median stem and choice lengths should sit at or below the real ones.
+- ***Final gate***: run `python3 scripts/check_style.py <final packet>`. The packet is not deliverable while any ERROR remains. Compare the shape of the output against the real corpus with `python3 scripts/check_style.py 'references/past_packets/*.tex' --summary` — the generated packet's median stem and choice lengths should sit at or below the real ones.
 - Once everything has been completed, delete all intermediate files ("Problems", "Solutions", "Outlines" documents).
 
 ---

@@ -2,7 +2,7 @@
 
 ***This file is the authority on HOW questions are worded. `FORMAT.md` governs structure; this file governs prose.***
 
-Every rule below was measured against the 16 real packets in `past_packets/`. The numbers are not
+Every rule below was measured against the 16 real packets in `references/past_packets/`. The numbers are not
 aspirational — they describe what real Science Bowl questions actually look like. A question that
 violates them does not read like Science Bowl, no matter how good the science is.
 
@@ -35,7 +35,7 @@ competitor must hold in memory before they know what is being asked.
 
 These are enforced by `scripts/check_style.py`. Treat them as pass/fail, not as guidelines.
 
-Every number below is measured from the 16 real packets in `past_packets/` (n=798 questions):
+Every number below is measured from the 16 real packets in `references/past_packets/` (n=798 questions):
 the **target** column is the real median, the **hard cap** column is the real p90. Writing to the
 target puts a question in the middle of the real distribution; exceeding the cap puts it outside
 90% of everything the competition has actually asked.

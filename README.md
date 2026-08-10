@@ -11,18 +11,18 @@ breaks the format, because competitors who buzz early have to repeat a multiple 
 verbatim. Two things guard against that:
 
 - `references/STYLE.md` — the wording specification: word limits, banned constructions, and worked
-  before/after rewrites. Every limit in it was measured from the packets in `past_packets/`.
+  before/after rewrites. Every limit in it was measured from the packets in `references/past_packets/`.
 - `scripts/check_style.py` — a mechanical linter for those rules, needing only the Python standard
   library.
 
 ```sh
 python3 scripts/check_style.py packet.tex                        # flag violations
-python3 scripts/check_style.py 'past_packets/*.tex' --summary     # see the real distribution
+python3 scripts/check_style.py 'references/past_packets/*.tex' --summary     # see the real distribution
 ```
 
 Thresholds are two-tier: the **target** for each limit is the median of the real packets, and the
 **hard cap** (where the linter errors) is their p90. The real packets are themselves imperfect, so
-running the linter over `past_packets/` reports a residue of genuine violations rather than zero.
+running the linter over `references/past_packets/` reports a residue of genuine violations rather than zero.
 
 Credits:
 

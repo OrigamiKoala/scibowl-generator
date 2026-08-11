@@ -80,4 +80,4 @@ The **Compiler** must format the final payload using this structure:
 
 If the user does not have a TeX compiler on their computer, do not install any. Just output the TeX file, no PDF.
 
-***CRITICAL: You MUST save ONLY the final PDF/TeX file in the user's Downloads folder***
+***CRITICAL: You MUST save ONLY the final PDF/TeX file in the user's Downloads folder ($HOME/Downloads). Do NOT save elswhere.***

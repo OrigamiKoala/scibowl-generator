@@ -196,6 +196,22 @@ ANSWER: 5 SIGMA, 1 PI (ACCEPT: 5 AND 1, DO NOT ACCEPT: 1 AND 5)
 If a short answer question can only be answered with a full sentence, it is a bad question for this
 format. Rewrite it to ask for the name of the thing.
 
+### Classic list formats ("Order the following" / "Identify all of the following")
+
+A small portion of short answer questions (~2–4 questions per 23-pair packet / ~5–10%) should follow classic Science Bowl list structures:
+
+1. **Ordering Questions**:
+   - Stem pattern: `Order the following three [items] [by increasing X / from least to greatest / from earliest to latest / from first to last]: 1) Item A; 2) Item B; 3) Item C.`
+   - Answer format: `ANSWER: 2, 1, 3` (or the correct numerical sequence).
+2. **Identification Questions**:
+   - Stem pattern: `Identify all of the following three [items/statements] that [property/condition]: 1) Item A; 2) Item B; 3) Item C.`
+   - Answer format: `ANSWER: 1 AND 3` (with synonyms where helpful: `(ACCEPT: 3 AND 1)`, or `ANSWER: ALL`, `ANSWER: NONE`, `ANSWER: 2`).
+
+**Rules for classic formats**:
+- Number items clearly with `1)`, `2)`, `3)` separated by semicolons.
+- Keep listed items succinct so the stem stays strictly under the short answer word cap (45 words for tossup, 65 words for bonus).
+- Do not overuse them: classic formats must remain a small portion of the packet to maintain pace and variety.
+
 ---
 
 ## 6. Worked rewrites

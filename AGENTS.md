@@ -14,12 +14,14 @@
   - Steps:
     1. Read through references/FORMAT.md and references/EXCLUDED_TOPICS.md, as well as the past packets in references/past_packets/ to determine the style and scope of the Science Bowl exam, as well as how many questions there should be.
     2. Brainstorm subject areas, types, and concepts for each individual problem. 
-    3. For each concept, brainstorm original, creative ways to test these concepts, avoiding standard textbook setups, while staying within the scope of the Science Bowl. Try to avoid repeating prior Science Bowl questions.
-    4. Generate a "Master Outline" document containing all brainstormed ideas for each problem.
+    3. Include a small portion of questions (approximately 2–4 questions per 23-pair round, or ~5–10% of total questions) that follow classic Science Bowl formats, specifically "order the following" and "identify all of the following".
+    4. For each concept, brainstorm original, creative ways to test these concepts, avoiding standard textbook setups, while staying within the scope of the Science Bowl. Try to avoid repeating prior Science Bowl questions.
+    5. Generate a "Master Outline" document containing all brainstormed ideas for each problem.
   - Constraints:
     - Banish stock, predictable questions that can be solved by memory or template-matching. The questions should be completely new and original.
     - Avoid topics listed in references/EXCLUDED_TOPICS.md
     - The concepts tested should be familiar, but the way they are asked should be novel and creative.
+    - Keep classic list-based formats ("order the following", "identify all of the following") to a strict small minority (2–4 per round) so the vast majority of questions remain standard direct conceptual questions.
     - ***Only propose concepts that can be tested inside the format's word limits.*** Read references/STYLE.md. For every multiple choice idea, sketch the four answer choices as you intend them — one to three words each, parallel in shape. If you cannot, the idea is unusable no matter how good the science is; discard it and propose another.
     - Favor concepts with a natural two-axis structure (one variable up, another down), since those map onto the 2x2 factorial choice grid that lets competitors buzz early.
     - Novelty belongs in *what* is asked, never in *how* it is worded. The phrasing should be indistinguishable from past packets.
@@ -65,6 +67,7 @@
     - Multiple choice answers often have a predictable structure, aiding pre-buzzes. For example, if the question was "Which of the following elements has the highest electronegativity?" the answers could be "W. H, X. C; Y. N, Z. O" instead of "W. Hydrogen, X. C, Y. Nitrogen, Z. O"
     - No answers should be long, complicated formulas.
     - Short answer answers are phrases of 1-3 words — a term, a number, or a name. Never a sentence. If a question can only be answered with a sentence, rewrite it to ask for the name of the thing. Add `(ACCEPT: ...)` and `(DO NOT ACCEPT: ...)` lists wherever a competitor could reasonably say a synonym or a near-miss.
+    - For classic list formats ("Order the following...", "Identify all of the following..."), list items clearly as `1) Item; 2) Item; 3) Item.` and format answers cleanly (e.g. `ANSWER: 2, 1, 3` or `ANSWER: 1 AND 3 (ACCEPT: 3 AND 1)`).
     - ***Banned constructions*** (none of these appear in real packets): "Consider a system in which...", "Suppose that...", "Imagine a scenario where...", "In the context of...", "Assuming ideal behavior...", "Neglecting all other effects...", "For the purposes of this question...", "It is important to note that...", "Recall that...", "Remember that...", "Do not assume...", "Be careful to...". Also avoid nominalizations: "undergoes a transformation" is "transforms"; "exhibits an increase in" is "increases".
 ---
 
@@ -127,6 +130,7 @@
     - Banish stock, predictable questions that can be solved by memory or template-matching. The questions should be completely new and original.
     - Avoid topics listed in references/EXCLUDED_TOPICS.md
     - The concepts tested should be familiar, but the way they are asked should be novel and creative.
+    - Ensure classic Science Bowl question formats ("order the following", "identify all of the following") are included, but make up only a small portion of questions (~2–4 per packet).
     - Write in the same style/tone as past Science Bowl packets.
     - Incorrect answer choices should correspond to the common misconceptions and errors that students would likely make. 
     - Keep a strictly neutral tone. NEVER include hints, warnings, or clarifying instructions (e.g., "Do not assume...", "Account for...", "Do not rely on...").

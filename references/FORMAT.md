@@ -32,6 +32,18 @@ Multiple Choice questions, when applicable, should have a consistent format (e.g
 
 Each answer choice should get a new line.
 
+# Classic Question Formats
+
+Include a small portion of questions (approximately 2–4 questions per 23-pair packet / ~5–10% of questions) that follow classic Science Bowl question archetypes, typically formatted as Short Answer:
+1. **"Order the following..."**:
+   - Format: "Order the following three [or four] [items/processes] [from least to greatest / earliest to latest / in order of increasing X]: 1) [Item A]; 2) [Item B]; 3) [Item C]."
+   - Answer format: Sequence of numbers (e.g., `ANSWER: 2, 1, 3` or `ANSWER: 1, 3, 2`).
+2. **"Identify all of the following..."**:
+   - Format: "Identify all of the following three [or four] [items/statements] that [condition/property]: 1) [Item A]; 2) [Item B]; 3) [Item C]."
+   - Answer format: List of numbers or terms (e.g., `ANSWER: 1 AND 3`, `ANSWER: ALL`, `ANSWER: NONE`, `ANSWER: 2`).
+
+***Constraint***: Classic formats must only make up a small portion of the overall packet so that the vast majority of questions remain standard direct conceptual and computational questions.
+
 # Writing Style
 
 ***This file governs structure. `references/STYLE.md` governs wording, and it is binding.***

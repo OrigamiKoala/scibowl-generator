@@ -30,7 +30,7 @@ All agents operate within the same environment.
 
 ### Step 1: Blueprint Configuration (Director & Brainstorm)
 - **Director** validates that all reference files are present in the workspace, including `references/STYLE.md` and `scripts/check_style.py`.
-- **Brainstorm** reads the format parameters and past test sets. It outputs the `Master Outline` mapping a science bowl question idea for each designated question slot.
+- **Brainstorm** reads the format parameters and past test sets. It outputs the `Master Outline` mapping a science bowl question idea for each designated question slot. It incorporates a small portion of classic Science Bowl question formats (e.g. "order the following", "identify all of the following", ~2–4 questions per packet).
 - For every multiple choice idea, the `Master Outline` must include a sketch of the four intended answer choices. An idea whose choices cannot be written as four short parallel phrases is discarded at this stage, before any drafting effort is spent on it.
 
 ### Step 2: Drafting & Graphic Rendering (Writer)
